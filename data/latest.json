@@ -1,9 +1,7 @@
 {
-  "generated_at": "2026-12-18T20:44:33Z",
-  "overall": "down",
-  "down": [
-    "File Agent (Render)"
-  ],
+  "generated_at": "2026-12-19T00:06:29Z",
+  "overall": "degraded",
+  "down": [],
   "sites": [
     {
       "name": "Currency Converter",
@@ -11,10 +9,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 131,
+      "ms": 179,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:33Z"
+      "checked_at": "2026-12-19T00:06:29Z"
     },
     {
       "name": "Portfolio",
@@ -22,10 +20,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 72,
+      "ms": 212,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:33Z"
+      "checked_at": "2026-12-19T00:06:29Z"
     },
     {
       "name": "Todo",
@@ -33,10 +31,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 135,
+      "ms": 167,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:33Z"
+      "checked_at": "2026-12-19T00:06:29Z"
     },
     {
       "name": "Password Generator",
@@ -44,10 +42,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 105,
+      "ms": 159,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:33Z"
+      "checked_at": "2026-12-19T00:06:29Z"
     },
     {
       "name": "Background Color Changer",
@@ -55,10 +53,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 53,
+      "ms": 162,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:33Z"
+      "checked_at": "2026-12-19T00:06:29Z"
     },
     {
       "name": "Quiz Competition",
@@ -69,7 +67,7 @@
       "ms": 144,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:33Z"
+      "checked_at": "2026-12-19T00:06:29Z"
     },
     {
       "name": "Orbit (frontend)",
@@ -77,10 +75,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 73,
+      "ms": 188,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:33Z"
+      "checked_at": "2026-12-19T00:06:29Z"
     },
     {
       "name": "Orbit API (health)",
@@ -88,10 +86,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 3638,
+      "ms": 3753,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:37Z"
+      "checked_at": "2026-12-19T00:06:33Z"
     },
     {
       "name": "ScholarSpace",
@@ -99,10 +97,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 145,
+      "ms": 158,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:33Z"
+      "checked_at": "2026-12-19T00:06:29Z"
     },
     {
       "name": "SnapLink",
@@ -110,10 +108,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 129,
+      "ms": 162,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:33Z"
+      "checked_at": "2026-12-19T00:06:29Z"
     },
     {
       "name": "SnapLink (API health)",
@@ -121,10 +119,10 @@
       "state": "degraded",
       "ok": true,
       "status": 200,
-      "ms": 16489,
+      "ms": 15926,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:50Z"
+      "checked_at": "2026-12-19T00:06:45Z"
     },
     {
       "name": "SnapLink API (standalone)",
@@ -132,21 +130,21 @@
       "state": "degraded",
       "ok": true,
       "status": 200,
-      "ms": 19555,
+      "ms": 13657,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-18T20:44:53Z"
+      "checked_at": "2026-12-19T00:06:43Z"
     },
     {
       "name": "File Agent (Render)",
       "url": "https://file-agent.onrender.com/health",
-      "state": "down",
-      "ok": false,
-      "status": 503,
-      "ms": 146,
-      "error": "expected HTTP 200, got 503",
-      "attempts": 2,
-      "checked_at": "2026-12-18T20:44:54Z"
+      "state": "degraded",
+      "ok": true,
+      "status": 200,
+      "ms": 50471,
+      "error": null,
+      "attempts": 1,
+      "checked_at": "2026-12-19T00:07:20Z"
     }
   ]
 }
