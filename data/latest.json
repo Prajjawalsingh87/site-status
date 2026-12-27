@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:28:05Z",
+  "generated_at": "2026-12-27T20:54:40Z",
   "overall": "degraded",
   "down": [],
   "sites": [
@@ -9,10 +9,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 268,
+      "ms": 169,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:06Z"
+      "checked_at": "2026-12-27T20:54:40Z"
     },
     {
       "name": "Portfolio",
@@ -20,10 +20,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 200,
+      "ms": 50,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:06Z"
+      "checked_at": "2026-12-27T20:54:40Z"
     },
     {
       "name": "Todo",
@@ -31,10 +31,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 159,
+      "ms": 153,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:06Z"
+      "checked_at": "2026-12-27T20:54:40Z"
     },
     {
       "name": "Password Generator",
@@ -42,10 +42,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 259,
+      "ms": 174,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:06Z"
+      "checked_at": "2026-12-27T20:54:40Z"
     },
     {
       "name": "Background Color Changer",
@@ -53,10 +53,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 276,
+      "ms": 62,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:06Z"
+      "checked_at": "2026-12-27T20:54:40Z"
     },
     {
       "name": "Quiz Competition",
@@ -64,10 +64,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 185,
+      "ms": 164,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:06Z"
+      "checked_at": "2026-12-27T20:54:40Z"
     },
     {
       "name": "Orbit (frontend)",
@@ -75,10 +75,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 216,
+      "ms": 46,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:06Z"
+      "checked_at": "2026-12-27T20:54:40Z"
     },
     {
       "name": "Orbit API (health)",
@@ -86,10 +86,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 3766,
+      "ms": 3334,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:09Z"
+      "checked_at": "2026-12-27T20:54:43Z"
     },
     {
       "name": "ScholarSpace",
@@ -97,10 +97,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 148,
+      "ms": 134,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:06Z"
+      "checked_at": "2026-12-27T20:54:40Z"
     },
     {
       "name": "SnapLink",
@@ -108,10 +108,10 @@
       "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 232,
+      "ms": 63,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:06Z"
+      "checked_at": "2026-12-27T20:54:40Z"
     },
     {
       "name": "SnapLink (API health)",
@@ -119,21 +119,21 @@
       "state": "degraded",
       "ok": true,
       "status": 200,
-      "ms": 16236,
+      "ms": 19745,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:28:22Z"
+      "checked_at": "2026-12-27T20:54:59Z"
     },
     {
       "name": "SnapLink API (standalone)",
       "url": "https://snaplink-api-six.vercel.app/health",
-      "state": "degraded",
+      "state": "up",
       "ok": true,
       "status": 200,
-      "ms": 13940,
+      "ms": 2136,
       "error": null,
-      "attempts": 1,
-      "checked_at": "2026-12-27T16:28:19Z"
+      "attempts": 2,
+      "checked_at": "2026-12-27T20:55:07Z"
     },
     {
       "name": "File Agent (Render)",
@@ -141,10 +141,10 @@
       "state": "degraded",
       "ok": true,
       "status": 200,
-      "ms": 70228,
+      "ms": 39180,
       "error": null,
       "attempts": 1,
-      "checked_at": "2026-12-27T16:29:16Z"
+      "checked_at": "2026-12-27T20:55:19Z"
     }
   ]
 }
